@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medesk — Облачная МИС и CRM для частных клиник с ЕГИСЗ и бесплатным тарифом</title>
+  <meta name="description" content="Облачная медицинская информационная система Medesk для малых и средних клиник. Расписание, ЭМК, онлайн-запись, сквозная аналитика и передача данных в ЕГИСЗ. Бесплатный тариф до 50 приёмов.">
+  <meta name="keywords" content="МИС для клиники, облачная МИС, медицинская информационная система, ЕГИСЗ, электронная медицинская карта, Medesk">
+
+  <!-- Подключение внешнего файла стилей -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========================================================= -->
+  <!-- СЛОТ 1: GOOGLE TAG MANAGER (вставьте код GTM ниже)         -->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- СЛОТ 2: ЯНДЕКС МЕТРИКА (вставьте код Метрики ниже)        -->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- СЛОТ 3: GOOGLE ANALYTICS 4 (если ставите напрямую без GTM)-->
+  <!-- ========================================================= -->
+
+  <!-- ========================================================= -->
+  <!-- СЛОТ 4: ПИКСЕЛЬ VK РЕКЛАМЫ (вставьте код пикселя ниже)    -->
+  <!-- ========================================================= -->
+
+  <!-- Микроразметка Schema.org (FAQPage) для SEO и попадания в ответы нейросетей (GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Сколько стоит облачная МИС Medesk для частной клиники?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "В Medesk есть бессрочный бесплатный тариф Free (до 50 приёмов в месяц и 2 пользователей без привязки карты). Тариф «Про» стоит от 1 200 рублей в месяц, также доступен 7-дневный бесплатный пробный период."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Поддерживает ли Medesk передачу данных в ЕГИСЗ и 152-ФЗ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да, Medesk полностью соответствует требованиям 152-ФЗ о защите персональных данных, поддерживает передачу СЭМД в РЭМД/ЕГИСЗ и работу с маркировкой «Честный Знак»."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- СЛОТ ДЛЯ NOSCRIPT-ЧАСТИ GOOGLE TAG MANAGER (после <body>) -->
+  <!-- ========================================================= -->
+
+  <!-- Шапка сайта -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">Medesk<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#segments">Для кого</a>
+        <a href="#features">Возможности</a>
+        <a href="#tariffs">Тарифы</a>
+        <a href="#faq">ЕГИСЗ и вопросы</a>
+      </nav>
+      <div>
+        <button onclick="openModal('Бесплатный старт (из шапки)')" id="btn-nav-start" class="btn btn-primary">
+          Начать бесплатно
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Первый экран (Hero) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Облачная МИС и CRM • 152-ФЗ и ЕГИСЗ</span>
+        <h1>Клиника без рутины: запуск за 2 часа и <span>0 ₽ на серверы</span></h1>
+        <p class="lead">
+          Единая система для расписания, электронной медкарты (ЭМК), онлайн-записи и сквозной аналитики. Начните с бессрочного бесплатного тарифа и масштабируйтесь по мере роста клиники.
+        </p>
+        <div class="hero-actions">
+          <button onclick="openModal('Тариф Free (первый экран)')" id="btn-hero-free" class="btn btn-accent">
+            Создать клинику бесплатно
+          </button>
+          <a href="#tariffs" id="btn-hero-tariffs" class="btn btn-secondary">
+            Сравнить тарифы
+          </a>
+        </div>
+        <p class="hero-note">Бесплатно до 50 приёмов в месяц и 2 пользователей • Без привязки банковской карты</p>
+      </div>
+
+      <!-- Визуальный блок «Показатели клиники» -->
+      <div class="dash-card">
+        <div class="dash-header">
+          <span class="dash-title">Показатели клиники после внедрения</span>
+          <span class="dash-status">Облако 24/7</span>
+        </div>
+        <div class="dash-item">
+          <div>
+            <div class="dash-label">Автонапоминания в SMS и WhatsApp</div>
+            <div class="dash-val">-32% неявок пациентов</div>
+          </div>
+          <span class="dash-tag">CRM-модуль</span>
+        </div>
+        <div class="dash-item">
+          <div>
+            <div class="dash-label">Заполнение осмотра по готовым шаблонам</div>
+            <div class="dash-val">40 секунд на карту</div>
+          </div>
+          <span class="dash-tag">30+ профилей</span>
+        </div>
+        <div class="dash-item">
+          <div>
+            <div class="dash-label">Передача СЭМД в РЭМД / ЕГИСЗ</div>
+            <div class="dash-val">Без штрафов Минздрава</div>
+          </div>
+          <span class="dash-tag">152-ФЗ</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Сегменты ЦА -->
+  <section id="segments" class="block">
+    <div class="container">
+      <h2 class="sec-title">Решение под масштаб вашей клиники</h2>
+      <p class="sec-sub">От первого частного кабинета до многопрофильного медицинского центра.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge badge-teal">Сегмент 1 • Старт с нуля</span>
+          <h3>Открывающиеся клиники и кабинеты (1–7 врачей)</h3>
+          <p>Запустите приём за 3 дня без покупки серверов и найма сисадмина. Начните с тарифа Free и подключайте модули по мере загрузки врачей.</p>
+          <button onclick="openModal('Сегмент: Открывающаяся клиника')" class="link-btn">
+            Запустить на бесплатном тарифе →
+          </button>
+        </div>
+        <div class="card">
+          <span class="badge">Сегмент 2 • Масштабирование</span>
+          <h3>Растущие многопрофильные клиники (8–30+ врачей)</h3>
+          <p>Устраните хаос в расписании, настройте сквозную аналитику рекламы, расчёт зарплат врачей и бесшовную выгрузку в ЕГИСЗ. Бесплатно перенесём базу из старой МИС.</p>
+          <button onclick="openModal('Сегмент: Растущая клиника')" class="link-btn">
+            Заказать бесплатный перенос базы →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ключевые функции -->
+  <section id="features" class="block bg-white">
+    <div class="container">
+      <h2 class="sec-title">Всё для управления клиникой в одном окне</h2>
+      <p class="sec-sub">Инструменты для врачей, администраторов, маркетологов и руководителя.</p>
+      <div class="grid-3">
+        <div class="card-gray">
+          <h3>Электронная медкарта (ЭМК)</h3>
+          <p>Готовые шаблоны протоколов осмотра, прикрепление снимков и анализов, защита данных по 152-ФЗ.</p>
+        </div>
+        <div class="card-gray">
+          <h3>Онлайн-запись и CRM</h3>
+          <p>Виджет на сайт и карты, автонапоминания пациентам, работа с повторными визитами и LTV.</p>
+        </div>
+        <div class="card-gray">
+          <h3>ЕГИСЗ и Честный Знак</h3>
+          <p>Передача СЭМД в РЭМД в течение 1 рабочего дня по приказам Минздрава и списание препаратов.</p>
+        </div>
+        <div class="card-gray">
+          <h3>Сквозная аналитика</h3>
+          <p>Окупаемость рекламы (ROI), загрузка кабинетов, средний чек и отчёты по источникам пациентов.</p>
+        </div>
+        <div class="card-gray">
+          <h3>Финансы и зарплаты</h3>
+          <p>Гибкий расчёт процентов и ставок врачей, онлайн-кассы (54-ФЗ), складской учёт расходников.</p>
+        </div>
+        <div class="card-gray">
+          <h3>Интеграции из коробки</h3>
+          <p>IP-телефония, лаборатории (Инвитро, Хеликс, Гемотест), агрегаторы ПроДокторов и СберЗдоровье.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Тарифы -->
+  <section id="tariffs" class="block">
+    <div class="container tariffs-container">
+      <h2 class="sec-title">Прозрачные тарифы без покупки серверов</h2>
+      <p class="sec-sub">Начните бесплатно и перейдите на расширенный тариф, когда поток пациентов вырастет.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="badge badge-teal">Для старта</span>
+          <h3>Тариф «Free»</h3>
+          <div class="price">0 ₽ <span>/ навсегда</span></div>
+          <ul class="tariff-list">
+            <li>✓ До 50 приёмов в месяц</li>
+            <li>✓ 2 пользователя (врач + администратор)</li>
+            <li>✓ Электронная медкарта и расписание</li>
+            <li>✓ Онлайн-запись на сайт</li>
+            <li>✓ Соответствие 152-ФЗ</li>
+          </ul>
+          <button onclick="openModal('Тариф Free (карточка тарифа)')" id="btn-plan-free" class="btn btn-dark">
+            Выбрать бесплатный тариф
+          </button>
+        </div>
+
+        <div class="card tariff-featured">
+          <span class="badge">Выбор клиник</span>
+          <h3>Тариф «Про»</h3>
+          <div class="price">от 1 200 ₽ <span>/ мес.</span></div>
+          <ul class="tariff-list">
+            <li>✓ Безлимит на количество приёмов</li>
+            <li>✓ Сквозная маркетинговая аналитика и CRM</li>
+            <li>✓ Расчёт зарплат врачей и складской учёт</li>
+            <li>✓ Интеграция с ЕГИСЗ / РЭМД и лабораториями</li>
+            <li>✓ Бесплатный перенос базы из старой МИС</li>
+          </ul>
+          <button onclick="openModal('Тариф Про — Триал 7 дней')" id="btn-plan-pro" class="btn btn-primary btn-full">
+            Попробовать 7 дней бесплатно
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Лид-магнит (CRM и email-рассылка для 5-й лабы) -->
+  <section class="block lead-section">
+    <div class="container">
+      <div class="lead-box">
+        <h2>Бесплатный чек-лист: «Запуск клиники и подключение ЕГИСЗ без штрафов»</h2>
+        <p>Оставьте рабочий email — пришлём пошаговый PDF-гайд и откроем тестовый доступ к Medesk.</p>
+        <form onsubmit="handleFormSubmit(event, 'lead-magnet')" id="form-lead-magnet" class="lead-form">
+          <input type="email" name="email" required placeholder="Ваш рабочий email">
+          <button type="submit" id="btn-submit-lead" class="btn btn-accent">Скачать гайд</button>
+        </form>
+        <p id="lead-magnet-success" class="lead-success hidden">
+          ✓ Готово! Ссылка на чек-лист и доступ отправлены на указанный email.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ для SEO и GEO -->
+  <section id="faq" class="block">
+    <div class="container">
+      <h2 class="sec-title faq-title">Частые вопросы владельцев клиник</h2>
+      <details open>
+        <summary>Сколько стоит облачная МИС Medesk?</summary>
+        <p>В Medesk доступен бессрочный бесплатный тариф Free (до 50 приёмов в месяц и 2 пользователей). Тариф «Про» начинается от 1 200 ₽/мес., также предоставляется 7-дневный бесплатный триал.</p>
+      </details>
+      <details>
+        <summary>Как быстро происходит внедрение и перенос базы?</summary>
+        <p>Базовая настройка и обучение персонала занимают около 2 часов. Полное развёртывание под ключ с переносом базы пациентов из Excel или старой МИС занимает от 3 дней до 2 недель без остановки работы клиники.</p>
+      </details>
+      <details>
+        <summary>Подходит ли система для передачи данных в ЕГИСЗ и работы с «Честным Знаком»?</summary>
+        <p>Да, система настроена для обязательной передачи СЭМД в РЭМД/ЕГИСЗ, учёта маркированных препаратов и полностью соответствует требованиям 152-ФЗ.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Учебный проект по маркетингу и веб-аналитике • Облачная МИС Medesk</p>
+  </footer>
+
+  <!-- Модальное окно регистрации (макроконверсия) -->
+  <div id="modal-register" class="modal-backdrop">
+    <div class="modal-card">
+      <button onclick="closeModal()" class="modal-close">✕</button>
+      <div id="modal-form-container">
+        <span id="modal-plan-badge" class="badge badge-teal">Тариф Free</span>
+        <h3 class="modal-title">Создать аккаунт клиники</h3>
+        <p class="modal-desc">Заполните форму, чтобы получить доступ к системе и консультацию по настройке ЕГИСЗ.</p>
+        <form onsubmit="handleModalSubmit(event)" id="form-modal-register">
+          <div class="form-group">
+            <label>Ваше имя</label>
+            <input type="text" required placeholder="Иван, руководитель клиники">
+          </div>
+          <div class="form-group">
+            <label>Рабочий Email</label>
+            <input type="email" required placeholder="director@clinic.ru">
+          </div>
+          <div class="form-group">
+            <label>Телефон для связи</label>
+            <input type="tel" required placeholder="+7 (999) 000-00-00">
+          </div>
+          <button type="submit" id="btn-modal-submit" class="btn btn-accent btn-full modal-submit">
+            Создать клинику бесплатно
+          </button>
+        </form>
+      </div>
+      <div id="modal-success-container" class="modal-success hidden">
+        <div class="success-icon">✓</div>
+        <h4>Заявка принята!</h4>
+        <p>Мы отправили данные для входа в облачную МИС Medesk на вашу почту.</p>
+        <button onclick="closeModal()" class="btn btn-primary">Вернуться на сайт</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Подключение внешнего файла скриптов -->
+  <script src="js/main.js"></script>
+</body>
+</html>
